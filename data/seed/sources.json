@@ -1,0 +1,248 @@
+{
+  "schemaVersion": "1.0.0",
+  "sources": [
+    {
+      "id": "seed-methodology",
+      "title": "Mr Koktel seed-data methodology",
+      "publisher": "Mr Koktel project",
+      "type": "dataset-methodology",
+      "url": null,
+      "accessedDate": null,
+      "note": "Category ranges are conservative engineering priors. They require brand- or batch-level replacement before precise calculation."
+    },
+    {
+      "id": "iba-daiquiri",
+      "title": "Daiquiri",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/daiquiri/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-whiskey-sour",
+      "title": "Whiskey Sour",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/whiskey-sour/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-margarita",
+      "title": "Margarita",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/margarita/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-sidecar",
+      "title": "Sidecar",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/sidecar/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-old-fashioned",
+      "title": "Old Fashioned",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/old-fashioned/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-manhattan",
+      "title": "Manhattan",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/manhattan/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-dry-martini",
+      "title": "Dry Martini",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/dry-martini/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-negroni",
+      "title": "Negroni",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/negroni/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-boulevardier",
+      "title": "Boulevardier",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/boulevardier/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-john-collins",
+      "title": "John Collins",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/john-collins/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-gin-fizz",
+      "title": "Gin Fizz",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/gin-fizz/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-french-75",
+      "title": "French 75",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/french-75/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-americano",
+      "title": "Americano",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/americano/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-spritz",
+      "title": "Spritz",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/spritz/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-cuba-libre",
+      "title": "Cuba Libre",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/cuba-libre/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-paloma",
+      "title": "Paloma",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/paloma/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-last-word",
+      "title": "Last Word",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/last-word/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-ramos-fizz",
+      "title": "Ramos Fizz",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/ramos-fizz/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-mai-tai",
+      "title": "Mai Tai",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/mai-tai/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "iba-penicillin",
+      "title": "Penicillin",
+      "publisher": "International Bartenders Association",
+      "type": "official-canonical-recipe",
+      "url": "https://iba-world.com/iba-cocktail/penicillin/",
+      "accessedDate": "2026-08-23",
+      "note": "Canonical formulation and service reference."
+    },
+    {
+      "id": "cooking-issues-dilution-one",
+      "title": "Cocktail Science in General, Part 1",
+      "publisher": "Cooking Issues",
+      "type": "expert-experiment",
+      "url": "https://cookingissues.com/2010/09/02/cocktail-science-in-general-part-1-of-2/",
+      "accessedDate": "2026-08-23",
+      "note": "Experimental observations on chilling and dilution."
+    },
+    {
+      "id": "cooking-issues-dilution-two",
+      "title": "Cocktail Science in General, Part 2",
+      "publisher": "Cooking Issues",
+      "type": "expert-experiment",
+      "url": "https://cookingissues.com/2010/09/08/cocktail-science-in-generalpart-2-of-2/",
+      "accessedDate": "2026-08-23",
+      "note": "Experimental observations on dilution preference, holdback, and texture."
+    },
+    {
+      "id": "icumsa-brix-definition",
+      "title": "Refractometric dry substance content",
+      "publisher": "International Commission for Uniform Methods of Sugar Analysis",
+      "type": "standards-definition",
+      "url": "https://www.icumsa.org/definitions/general-definitions/refractometric-dry-substance-content/",
+      "accessedDate": "2026-08-23",
+      "note": "Defines refractometric dry substance as a mass fraction; exact sucrose equivalence applies only to pure sucrose solutions."
+    },
+    {
+      "id": "uf-carbonation-guide",
+      "title": "A Guide to Carbonating Beverages at Small Scale",
+      "publisher": "University of Florida IFAS Extension",
+      "type": "university-guidance",
+      "url": "https://ask.ifas.ufl.edu/publication/FS379",
+      "accessedDate": "2026-08-23",
+      "note": "Carbonation units, representative beverage ranges, and pressure-safety guidance."
+    },
+    {
+      "id": "guelph-milk-proteins",
+      "title": "Milk Proteins: Caseins, Casein Micelles, Whey Proteins, Enzymes",
+      "publisher": "University of Guelph",
+      "type": "university-guidance",
+      "url": "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/milk-proteins-caseins-casein-micelles-whey-proteins-enzymes/",
+      "accessedDate": "2026-08-23",
+      "note": "Casein precipitation and ethanol destabilization context."
+    },
+    {
+      "id": "fda-egg-safety",
+      "title": "What You Need to Know About Egg Safety",
+      "publisher": "U.S. Food and Drug Administration",
+      "type": "regulatory-guidance",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+      "accessedDate": "2026-08-23",
+      "note": "Pasteurized egg guidance for preparations served raw or undercooked."
+    }
+  ]
+}

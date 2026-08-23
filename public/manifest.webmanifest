@@ -1,0 +1,9 @@
+{
+  "name": "Mr Koktel",
+  "short_name": "Mr Koktel",
+  "description": "Cocktail knowledge, with structure.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0c0c",
+  "theme_color": "#0b0c0c"
+}

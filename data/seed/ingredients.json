@@ -1,0 +1,1338 @@
+{
+  "schemaVersion": "1.0.0",
+  "ingredients": [
+    {
+      "id": "still-water",
+      "name": "Still water",
+      "family": "lengthener",
+      "description": "Noncarbonated potable water used for dilution and preparation.",
+      "roleContributions": [
+        { "role": "dilution", "intensity": 1, "rationale": "Adds water without intentional flavor or alcohol." },
+        { "role": "lengthener", "intensity": 0.5, "rationale": "Can extend a drink while lowering concentration." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Potable still water." },
+        "sugarGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "No added sugar." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 0.997, "typical": 0.998, "max": 1, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Temperature-dependent approximation for water." },
+        "carbonationVolumes": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Still rather than carbonated." },
+        "fatGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "proteinGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null }
+      },
+      "sensoryDescriptors": ["clean", "neutral"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["seed-methodology"],
+      "dataNote": "Mineral content is intentionally unknown and should be recorded for a specific water when relevant."
+    },
+    {
+      "id": "white-sugar",
+      "name": "White granulated sugar",
+      "family": "sweetener",
+      "description": "Crystalline sucrose used directly or as a preparation input.",
+      "roleContributions": [
+        { "role": "sweetener", "intensity": 1, "rationale": "Provides a defined sucrose load." },
+        { "role": "texture", "intensity": 0.2, "rationale": "Dissolved sucrose increases dissolved solids and body." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": { "min": 100, "typical": 100, "max": 100, "confidence": "high", "basis": "standards-definition", "sourceIds": ["icumsa-brix-definition"], "note": "Modelled as pure sucrose by mass." },
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["sweet", "clean"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": true, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "g",
+      "preparationId": null,
+      "sourceIds": ["icumsa-brix-definition", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "family": "sweetener",
+      "description": "Variable natural sweetener used here as an aromatic syrup input.",
+      "roleContributions": [
+        { "role": "sweetener", "intensity": 0.95, "rationale": "Provides concentrated glucose, fructose, and other soluble solids." },
+        { "role": "aromatic", "intensity": 0.65, "rationale": "Floral, waxy, and varietal aroma persists after dilution." },
+        { "role": "texture", "intensity": 0.7, "rationale": "High dissolved-solids content adds viscosity." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": { "min": 76, "typical": 80, "max": 82, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Varietal and moisture content vary." },
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.38, "typical": 1.42, "max": 1.45, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Temperature- and moisture-dependent." },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["honey", "floral", "waxy"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "g",
+      "preparationId": null,
+      "sourceIds": ["seed-methodology", "iba-penicillin"],
+      "dataNote": "Replace category values with supplier or batch measurements when calculating sugar precisely."
+    },
+    {
+      "id": "fine-sea-salt",
+      "name": "Fine food-grade salt",
+      "family": "seasoning",
+      "description": "Dry salt used in tiny direct doses or a measured saline preparation.",
+      "roleContributions": [
+        { "role": "saline", "intensity": 1, "rationale": "Provides sodium chloride seasoning." },
+        { "role": "modifier", "intensity": 0.2, "rationale": "Small doses can alter perceived bitterness and overall contrast." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["saline", "mineral"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": true, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "g",
+      "preparationId": null,
+      "sourceIds": ["seed-methodology", "iba-paloma"],
+      "dataNote": "Dry bulk density and grain size are intentionally unknown; weigh rather than infer from volume."
+    },
+    {
+      "id": "orange-flower-water",
+      "name": "Orange flower water",
+      "family": "seasoning",
+      "description": "Highly aromatic hydrosol used at drop or dash scale.",
+      "roleContributions": [
+        { "role": "aromatic", "intensity": 1, "rationale": "Concentrated orange-blossom aroma at a small reference dose." },
+        { "role": "modifier", "intensity": 0.35, "rationale": "Changes the drink's floral character without meaningful bulk." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Assumes a nonalcoholic culinary hydrosol; verify product label." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 0.99, "typical": 1, "max": 1.01, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Approximate; supplier data preferred." },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["orange-blossom", "floral", "citrus"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "drop",
+      "preparationId": null,
+      "sourceIds": ["iba-ramos-fizz", "seed-methodology"],
+      "dataNote": "Products vary sharply in intensity; sensory-dose calibration is required."
+    },
+    {
+      "id": "saline-solution-20",
+      "name": "Saline solution, 20 percent by mass",
+      "family": "seasoning",
+      "description": "Defined dropper preparation containing 20 percent salt by total mass.",
+      "roleContributions": [
+        { "role": "saline", "intensity": 1, "rationale": "Provides measurable salt in small liquid doses." },
+        { "role": "modifier", "intensity": 0.25, "rationale": "Allows repeatable sensory seasoning." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100G": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": null },
+        "titratableAcidityGPerL": null,
+        "saltGPerL": { "min": 220, "typical": 228, "max": 235, "confidence": "medium", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": "Derived from 20 percent w/w and an approximate solution density; measured density improves the result." },
+        "densityGPerMl": { "min": 1.1, "typical": 1.14, "max": 1.18, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["saline", "clean"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "drop",
+      "preparationId": "prepare-saline-solution-20",
+      "sourceIds": ["seed-methodology"],
+      "dataNote": "Final drink salinity should be calculated in grams per litre."
+    },
+    {
+      "id": "simple-syrup-1-1",
+      "name": "Simple syrup, 1:1 by mass",
+      "family": "sweetener",
+      "description": "Defined syrup containing equal starting masses of sucrose and water.",
+      "roleContributions": [
+        { "role": "sweetener", "intensity": 1, "rationale": "Provides a repeatable sucrose dose." },
+        { "role": "texture", "intensity": 0.35, "rationale": "Adds dissolved solids and moderate body." },
+        { "role": "dilution", "intensity": 0.25, "rationale": "Approximately half of the preparation mass is water." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["icumsa-brix-definition"], "note": null },
+        "sugarGPer100Ml": { "min": 60, "typical": 61.5, "max": 63, "confidence": "medium", "basis": "derived-calculation", "sourceIds": ["icumsa-brix-definition", "seed-methodology"], "note": "Depends on measured density and evaporation." },
+        "sugarGPer100G": { "min": 50, "typical": 50, "max": 50, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["icumsa-brix-definition"], "note": "Theoretical value before process loss." },
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.2, "typical": 1.23, "max": 1.26, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Measure the finished batch for precise volume conversion." },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": null },
+        "proteinGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": null }
+      },
+      "sensoryDescriptors": ["sweet", "clean", "neutral"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": "prepare-simple-syrup-1-1",
+      "sourceIds": ["icumsa-brix-definition", "iba-daiquiri", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "rich-syrup-2-1",
+      "name": "Rich syrup, 2:1 by mass",
+      "family": "sweetener",
+      "description": "Defined syrup containing two starting parts sucrose to one part water by mass.",
+      "roleContributions": [
+        { "role": "sweetener", "intensity": 1, "rationale": "Provides more sucrose per millilitre than 1:1 syrup." },
+        { "role": "texture", "intensity": 0.6, "rationale": "Higher dissolved solids add greater body." },
+        { "role": "dilution", "intensity": 0.15, "rationale": "One third of the starting preparation mass is water." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["icumsa-brix-definition"], "note": null },
+        "sugarGPer100Ml": { "min": 86, "typical": 88.7, "max": 91, "confidence": "medium", "basis": "derived-calculation", "sourceIds": ["icumsa-brix-definition", "seed-methodology"], "note": "Depends on density and evaporation." },
+        "sugarGPer100G": { "min": 66.7, "typical": 66.7, "max": 66.7, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["icumsa-brix-definition"], "note": "Theoretical value before process loss." },
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.29, "typical": 1.33, "max": 1.36, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": null },
+        "proteinGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": null }
+      },
+      "sensoryDescriptors": ["sweet", "rich", "clean"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": "prepare-rich-syrup-2-1",
+      "sourceIds": ["icumsa-brix-definition", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "honey-syrup-3-1",
+      "name": "Honey syrup, 3:1 by mass",
+      "family": "sweetener",
+      "description": "Working syrup made from three parts honey and one part water by mass.",
+      "roleContributions": [
+        { "role": "sweetener", "intensity": 0.95, "rationale": "Provides concentrated honey-derived sugar." },
+        { "role": "aromatic", "intensity": 0.7, "rationale": "Adds floral, waxy, and varietal notes." },
+        { "role": "texture", "intensity": 0.55, "rationale": "Adds substantial dissolved solids." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 70, "typical": 75, "max": 80, "confidence": "low", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": "Wide range reflects honey composition and uncertain finished density." },
+        "sugarGPer100G": { "min": 57, "typical": 60, "max": 61.5, "confidence": "medium", "basis": "derived-calculation", "sourceIds": ["seed-methodology"], "note": "Derived from a 3:1 preparation and category honey sugar range." },
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.2, "typical": 1.25, "max": 1.3, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Measure each batch." },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["honey", "floral", "waxy", "rich"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": "prepare-honey-syrup-3-1",
+      "sourceIds": ["iba-penicillin", "seed-methodology"],
+      "dataNote": "Use measured finished density and soluble solids for batch calculation."
+    },
+    {
+      "id": "orgeat-syrup",
+      "name": "Almond orgeat syrup",
+      "family": "sweetener",
+      "description": "Sweet almond preparation with floral seasoning and emulsion-derived texture.",
+      "roleContributions": [
+        { "role": "sweetener", "intensity": 0.85, "rationale": "Supplies substantial sugar." },
+        { "role": "texture", "intensity": 0.75, "rationale": "Almond solids and emulsion add body." },
+        { "role": "aromatic", "intensity": 0.7, "rationale": "Adds almond and orange-blossom aroma." },
+        { "role": "modifier", "intensity": 0.8, "rationale": "Defines many tropical formulations." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Alcohol-free preparation; commercial products may differ." },
+        "sugarGPer100Ml": { "min": 45, "typical": 55, "max": 65, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Commercial and house formulations vary widely." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.15, "typical": 1.22, "max": 1.3, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["almond", "marzipan", "orange-blossom", "creamy"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": true, "particulate": true, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": "prepare-orgeat-syrup",
+      "sourceIds": ["iba-mai-tai", "seed-methodology"],
+      "dataNote": "Contains tree nuts; exact sugar, fat, and solids require product or batch data."
+    },
+    {
+      "id": "agave-syrup",
+      "name": "Agave syrup",
+      "family": "sweetener",
+      "description": "Concentrated agave-derived sweetener used in small quantities.",
+      "roleContributions": [
+        { "role": "sweetener", "intensity": 1, "rationale": "Provides concentrated sugars." },
+        { "role": "texture", "intensity": 0.6, "rationale": "High dissolved solids add body." },
+        { "role": "modifier", "intensity": 0.35, "rationale": "Adds mild agave and caramelized notes." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 70, "typical": 76, "max": 82, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use product label and density for a specific brand." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.32, "typical": 1.37, "max": 1.42, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["agave", "caramel", "earthy", "sweet"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-margarita", "seed-methodology"],
+      "dataNote": "This represents full-strength syrup, not a diluted working syrup."
+    },
+    {
+      "id": "grenadine",
+      "name": "Pomegranate grenadine",
+      "family": "sweetener",
+      "description": "Sweet pomegranate-flavoured syrup with variable fruit and acid content.",
+      "roleContributions": [
+        { "role": "sweetener", "intensity": 0.9, "rationale": "Provides a concentrated sugar dose." },
+        { "role": "modifier", "intensity": 0.7, "rationale": "Adds pomegranate character and colour." },
+        { "role": "acid", "intensity": 0.2, "rationale": "Some formulations carry meaningful fruit or added acid." },
+        { "role": "aromatic", "intensity": 0.45, "rationale": "Adds berry-like and floral aroma." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Verify alcoholic specialty products separately." },
+        "sugarGPer100Ml": { "min": 45, "typical": 55, "max": 65, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Recipe and brand dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 2, "typical": 6, "max": 15, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Reference acid and endpoint must be attached to a measured batch." },
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.15, "typical": 1.22, "max": 1.3, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["pomegranate", "berry", "floral", "sweet-tart"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["seed-methodology"],
+      "dataNote": "Treat colour as presentation metadata rather than evidence of fruit content."
+    },
+    {
+      "id": "london-dry-gin",
+      "name": "London dry gin",
+      "family": "spirit",
+      "description": "Dry juniper-led distilled gin represented as a category range.",
+      "roleContributions": [
+        { "role": "base", "intensity": 1, "rationale": "Common full-strength cocktail base." },
+        { "role": "aromatic", "intensity": 0.85, "rationale": "Juniper, citrus peel, and botanical aroma remain prominent." },
+        { "role": "modifier", "intensity": 0.25, "rationale": "Can season a split-base formula." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 37.5, "typical": 45, "max": 47, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Brand values must override this range." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["juniper", "citrus-peel", "coriander", "herbal"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-dry-martini", "iba-negroni", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "white-rum",
+      "name": "White rum",
+      "family": "spirit",
+      "description": "Light-coloured rum represented as a dry category base.",
+      "roleContributions": [
+        { "role": "base", "intensity": 1, "rationale": "Common base for citrus and highball drinks." },
+        { "role": "aromatic", "intensity": 0.5, "rationale": "Contributes cane, light fruit, and fermentation notes." },
+        { "role": "modifier", "intensity": 0.3, "rationale": "Can lighten a more aromatic split rum base." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 37.5, "typical": 40, "max": 45, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Brand values must override this range." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["sugarcane", "light-fruit", "vanilla", "citrus"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-daiquiri", "iba-cuba-libre", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "aged-jamaican-rum",
+      "name": "Aged Jamaican rum",
+      "family": "spirit",
+      "description": "Aromatic aged Jamaican rum represented as a broad category.",
+      "roleContributions": [
+        { "role": "base", "intensity": 1, "rationale": "Can carry a tropical or spirit-forward drink." },
+        { "role": "aromatic", "intensity": 0.95, "rationale": "High ester and aged notes can dominate at modest doses." },
+        { "role": "modifier", "intensity": 0.65, "rationale": "Useful as the aromatic portion of a split base." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 40, "typical": 45, "max": 57, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "The category includes standard and higher-proof products." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["banana", "pineapple", "molasses", "ester"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-mai-tai", "seed-methodology"],
+      "dataNote": "Added sugar, colouring, and proof are unknown until a product record is supplied."
+    },
+    {
+      "id": "amber-martinique-rum",
+      "name": "Amber Martinique molasses rum",
+      "family": "spirit",
+      "description": "Amber Martinique molasses-based rum category used by the IBA Mai Tai formulation.",
+      "roleContributions": [
+        { "role": "base", "intensity": 0.9, "rationale": "Forms half of a canonical split rum base." },
+        { "role": "modifier", "intensity": 0.65, "rationale": "Adds a distinct aged cane profile to another rum." },
+        { "role": "aromatic", "intensity": 0.7, "rationale": "Provides barrel, cane, and spice notes." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 40, "typical": 40, "max": 50, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use the actual bottle ABV." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["sugarcane", "oak", "dried-fruit", "spice"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-mai-tai", "seed-methodology"],
+      "dataNote": "This label follows the IBA ingredient wording and does not imply an origin history."
+    },
+    {
+      "id": "bourbon",
+      "name": "Bourbon whiskey",
+      "family": "spirit",
+      "description": "American whiskey category with oak, vanilla, and caramel-associated character.",
+      "roleContributions": [
+        { "role": "base", "intensity": 1, "rationale": "Full-strength base for sours and spirit-forward drinks." },
+        { "role": "aromatic", "intensity": 0.7, "rationale": "Oak, vanilla, and baking-spice notes contribute strongly." },
+        { "role": "modifier", "intensity": 0.3, "rationale": "Can soften or sweeten the impression of a split whiskey base." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 40, "typical": 45, "max": 50, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Higher-proof products exist outside the seed range." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["vanilla", "caramel", "oak", "baking-spice"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-whiskey-sour", "iba-old-fashioned", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "rye-whiskey",
+      "name": "Rye whiskey",
+      "family": "spirit",
+      "description": "Rye-led whiskey category with a relatively spicy sensory profile.",
+      "roleContributions": [
+        { "role": "base", "intensity": 1, "rationale": "Classic base for aromatized-wine and bitter drinks." },
+        { "role": "aromatic", "intensity": 0.75, "rationale": "Pepper, grain, and oak notes provide lift." },
+        { "role": "modifier", "intensity": 0.35, "rationale": "Adds dryness and spice to split bases." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 40, "typical": 45, "max": 50, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use actual bottle ABV." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["rye-grain", "pepper", "oak", "baking-spice"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-manhattan", "iba-boulevardier", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "blended-scotch",
+      "name": "Blended Scotch whisky",
+      "family": "spirit",
+      "description": "Blended Scotch category used as the principal base in a Penicillin reference.",
+      "roleContributions": [
+        { "role": "base", "intensity": 1, "rationale": "Provides the majority of alcohol and whisky structure." },
+        { "role": "aromatic", "intensity": 0.65, "rationale": "Adds malt, grain, orchard fruit, and subtle smoke." },
+        { "role": "modifier", "intensity": 0.3, "rationale": "Can contribute whisky character within a split base." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 40, "typical": 40, "max": 46, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use actual bottle ABV." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["malt", "grain", "orchard-fruit", "light-smoke"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-penicillin", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "islay-scotch",
+      "name": "Islay single malt Scotch whisky",
+      "family": "spirit",
+      "description": "Assertively smoky Scotch category used at a small floating dose.",
+      "roleContributions": [
+        { "role": "aromatic", "intensity": 1, "rationale": "Smoke and maritime aroma remain prominent at a small dose." },
+        { "role": "modifier", "intensity": 0.9, "rationale": "Transforms a base whisky profile without replacing it." },
+        { "role": "base", "intensity": 0.45, "rationale": "Still contributes meaningful ethanol and structure." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 40, "typical": 46, "max": 57, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Proof and smoke intensity vary greatly." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["peat-smoke", "maritime", "malt", "medicinal"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-penicillin", "seed-methodology"],
+      "dataNote": "Sensory potency needs bottle-level calibration."
+    },
+    {
+      "id": "tequila-blanco",
+      "name": "Blanco tequila",
+      "family": "spirit",
+      "description": "Unaged or minimally rested agave spirit represented as a category.",
+      "roleContributions": [
+        { "role": "base", "intensity": 1, "rationale": "Primary alcoholic base in daisies and highballs." },
+        { "role": "aromatic", "intensity": 0.8, "rationale": "Agave, pepper, citrus, and vegetal notes remain prominent." },
+        { "role": "modifier", "intensity": 0.35, "rationale": "Can add agave character within a split base." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 35, "typical": 40, "max": 45, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use actual bottle ABV." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["agave", "vegetal", "black-pepper", "citrus"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-margarita", "iba-paloma", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "family": "spirit",
+      "description": "Grape brandy category represented for classic cocktail use.",
+      "roleContributions": [
+        { "role": "base", "intensity": 1, "rationale": "Primary alcoholic structure in a Sidecar." },
+        { "role": "aromatic", "intensity": 0.75, "rationale": "Grape, dried-fruit, oak, and floral aromas contribute complexity." },
+        { "role": "modifier", "intensity": 0.35, "rationale": "Can enrich a split spirit base." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 40, "typical": 40, "max": 45, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use actual bottle ABV." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["grape", "dried-fruit", "oak", "floral"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-sidecar", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "vodka",
+      "name": "Vodka",
+      "family": "spirit",
+      "description": "Neutral distilled spirit category useful for controlled base substitution.",
+      "roleContributions": [
+        { "role": "base", "intensity": 1, "rationale": "Contributes ethanol with limited category aroma." },
+        { "role": "modifier", "intensity": 0.15, "rationale": "Can increase alcoholic structure without much added flavour." },
+        { "role": "texture", "intensity": 0.15, "rationale": "Ethanol changes weight and trigeminal perception." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 37.5, "typical": 40, "max": 45, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use actual bottle ABV." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["neutral", "clean", "alcohol"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["seed-methodology"],
+      "dataNote": "Flavoured or sweetened vodka requires its own record."
+    },
+    {
+      "id": "sweet-vermouth",
+      "name": "Sweet vermouth",
+      "family": "fortified-wine",
+      "description": "Sweet aromatized fortified wine represented as a category range.",
+      "roleContributions": [
+        { "role": "modifier", "intensity": 1, "rationale": "Provides wine, botanical, bitter, and sweet structure." },
+        { "role": "sweetener", "intensity": 0.5, "rationale": "Contains meaningful sugar." },
+        { "role": "bitter", "intensity": 0.35, "rationale": "Botanical bitterness contributes to balance." },
+        { "role": "aromatic", "intensity": 0.75, "rationale": "Herb, spice, and wine aromas are central." },
+        { "role": "base", "intensity": 0.35, "rationale": "Can serve as a lower-ABV base in an Americano-style drink." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 14.5, "typical": 16, "max": 18, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use bottle ABV." },
+        "sugarGPer100Ml": { "min": 12, "typical": 15, "max": 18, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Style and brand dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 3, "typical": 5, "max": 8, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Reference acid and endpoint are unspecified in this seed prior." },
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["wine", "herbal", "baking-spice", "caramel"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-manhattan", "iba-negroni", "iba-americano", "seed-methodology"],
+      "dataNote": "Opened storage conditions and oxidation state materially affect quality but are not quantified here."
+    },
+    {
+      "id": "dry-vermouth",
+      "name": "Dry vermouth",
+      "family": "fortified-wine",
+      "description": "Dry aromatized fortified wine represented as a category range.",
+      "roleContributions": [
+        { "role": "modifier", "intensity": 1, "rationale": "Provides wine and botanical structure." },
+        { "role": "aromatic", "intensity": 0.75, "rationale": "Floral, herb, and citrus notes remain central." },
+        { "role": "bitter", "intensity": 0.25, "rationale": "Botanical bitterness contributes dryness." },
+        { "role": "base", "intensity": 0.3, "rationale": "Can form a lower-proof base in reverse-style drinks." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 15, "typical": 18, "max": 19, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use bottle ABV." },
+        "sugarGPer100Ml": { "min": 2, "typical": 3.5, "max": 5, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Style and brand dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 3, "typical": 5, "max": 8, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Reference acid and endpoint are unspecified in this seed prior." },
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["wine", "herbal", "floral", "citrus-peel"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-dry-martini", "seed-methodology"],
+      "dataNote": "Opened storage conditions and oxidation state materially affect quality but are not quantified here."
+    },
+    {
+      "id": "brut-sparkling-wine",
+      "name": "Brut sparkling wine",
+      "family": "sparkling-wine",
+      "description": "Dry sparkling wine represented as a cold carbonated ingredient.",
+      "roleContributions": [
+        { "role": "lengthener", "intensity": 0.85, "rationale": "Extends a drink with wine and water." },
+        { "role": "carbonation", "intensity": 1, "rationale": "Supplies dissolved carbon dioxide." },
+        { "role": "modifier", "intensity": 0.7, "rationale": "Adds wine, fruit, yeast, and acid character." },
+        { "role": "acid", "intensity": 0.25, "rationale": "Wine acids contribute to perceived freshness." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 10.5, "typical": 11.5, "max": 12.5, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use bottle ABV." },
+        "sugarGPer100Ml": { "min": 0.6, "typical": 1.2, "max": 1.5, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Representative brut range; label terminology varies by jurisdiction." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 5, "typical": 6.5, "max": 9, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "TA basis varies; batch value preferred." },
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": { "min": 4.6, "typical": 5, "max": 6, "confidence": "medium", "basis": "category-range", "sourceIds": ["uf-carbonation-guide"], "note": "Retention after opening and mixing is lower and uncertain." },
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["wine", "apple", "citrus", "yeast"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": true, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-french-75", "iba-spritz", "uf-carbonation-guide", "seed-methodology"],
+      "dataNote": "Add after shaking; do not seal and agitate in an ordinary cocktail tin."
+    },
+    {
+      "id": "orange-liqueur",
+      "name": "Dry orange liqueur",
+      "family": "liqueur",
+      "description": "Orange-peel liqueur represented broadly enough to require bottle-level sugar and ABV overrides.",
+      "roleContributions": [
+        { "role": "modifier", "intensity": 1, "rationale": "Orange peel links spirit and citrus components." },
+        { "role": "sweetener", "intensity": 0.75, "rationale": "Contributes substantial sugar." },
+        { "role": "aromatic", "intensity": 0.9, "rationale": "Concentrated sweet and bitter orange aroma." },
+        { "role": "base", "intensity": 0.25, "rationale": "Contributes meaningful ethanol at common cocktail doses." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 20, "typical": 40, "max": 40, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "The category spans lower- and higher-proof products; actual product data is essential." },
+        "sugarGPer100Ml": { "min": 18, "typical": 24, "max": 35, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Brand-specific values vary widely." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["orange", "bitter-orange", "citrus-peel", "floral"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-margarita", "iba-sidecar", "iba-mai-tai", "seed-methodology"],
+      "dataNote": "Never treat category sugar and ABV as a precise product specification."
+    },
+    {
+      "id": "red-bitter-aperitif",
+      "name": "Red bitter aperitif",
+      "family": "bitter",
+      "description": "Sweetened red bitter aperitif represented as a category.",
+      "roleContributions": [
+        { "role": "bitter", "intensity": 1, "rationale": "Provides pronounced botanical bitterness." },
+        { "role": "modifier", "intensity": 0.95, "rationale": "Adds a distinctive bitter-orange and herbal profile." },
+        { "role": "sweetener", "intensity": 0.55, "rationale": "Carries meaningful sugar despite bitter perception." },
+        { "role": "aromatic", "intensity": 0.7, "rationale": "Orange, gentian, herb, and spice aromas contribute." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 20, "typical": 25, "max": 28.5, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Market and product dependent." },
+        "sugarGPer100Ml": { "min": 18, "typical": 22, "max": 26, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use product data when available." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["bitter-orange", "gentian", "herbal", "spice"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-negroni", "iba-americano", "iba-spritz", "seed-methodology"],
+      "dataNote": "Bitterness intensity is a normalized sensory prior, not IBU."
+    },
+    {
+      "id": "green-herbal-liqueur",
+      "name": "Green herbal liqueur",
+      "family": "liqueur",
+      "description": "High-proof intensely herbal liqueur category corresponding to the IBA Last Word ingredient.",
+      "roleContributions": [
+        { "role": "modifier", "intensity": 1, "rationale": "Dominant herbal and spice character at moderate dose." },
+        { "role": "sweetener", "intensity": 0.65, "rationale": "Carries significant liqueur sugar." },
+        { "role": "aromatic", "intensity": 1, "rationale": "Highly concentrated herb, spice, and floral aroma." },
+        { "role": "base", "intensity": 0.45, "rationale": "High ABV contributes substantial ethanol." },
+        { "role": "bitter", "intensity": 0.45, "rationale": "Botanical bitterness contributes alongside sweetness." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 55, "typical": 55, "max": 55, "confidence": "medium", "basis": "canonical-formulation", "sourceIds": ["iba-last-word"], "note": "Represents the named high-proof green liqueur style; verify actual bottle." },
+        "sugarGPer100Ml": { "min": 20, "typical": 25, "max": 35, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Exact composition is product-specific." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["herbal", "anise", "mint", "spice"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-last-word", "seed-methodology"],
+      "dataNote": "Use actual product specifications for calculation."
+    },
+    {
+      "id": "maraschino-liqueur",
+      "name": "Maraschino liqueur",
+      "family": "liqueur",
+      "description": "Clear cherry-derived liqueur with floral, nutty, and stone-fruit character.",
+      "roleContributions": [
+        { "role": "modifier", "intensity": 0.95, "rationale": "Adds a distinctive cherry-pit and floral profile." },
+        { "role": "sweetener", "intensity": 0.65, "rationale": "Contributes liqueur sugar." },
+        { "role": "aromatic", "intensity": 0.85, "rationale": "Stone-fruit, almond-like, and floral notes are potent." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 24, "typical": 32, "max": 32, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use actual bottle ABV." },
+        "sugarGPer100Ml": { "min": 20, "typical": 25, "max": 35, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Product-specific." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["cherry", "almond", "floral", "stone-fruit"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-last-word", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "aromatic-bitters",
+      "name": "Aromatic cocktail bitters",
+      "family": "bitter",
+      "description": "Concentrated alcoholic bitters intended for dash-scale seasoning.",
+      "roleContributions": [
+        { "role": "bitter", "intensity": 1, "rationale": "Provides concentrated bitterness at small dose." },
+        { "role": "aromatic", "intensity": 1, "rationale": "Adds concentrated clove, spice, root, and herb aroma." },
+        { "role": "modifier", "intensity": 0.5, "rationale": "A few dashes can bind or redirect a formula." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 35, "typical": 44.7, "max": 50, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Bottle value and dash size must override this prior." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["clove", "baking-spice", "gentian", "herbal"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "dash",
+      "preparationId": null,
+      "sourceIds": ["iba-old-fashioned", "iba-manhattan", "seed-methodology"],
+      "dataNote": "A dash is not standardized; calibrate the dispenser in millilitres."
+    },
+    {
+      "id": "orange-bitters",
+      "name": "Orange cocktail bitters",
+      "family": "bitter",
+      "description": "Concentrated bitters emphasizing orange peel and spice.",
+      "roleContributions": [
+        { "role": "bitter", "intensity": 0.85, "rationale": "Provides concentrated peel and botanical bitterness." },
+        { "role": "aromatic", "intensity": 1, "rationale": "Adds intense orange and spice aroma." },
+        { "role": "modifier", "intensity": 0.55, "rationale": "Small doses brighten and connect spirit and wine." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 28, "typical": 40, "max": 45, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use actual bottle ABV and calibrated dash size." },
+        "sugarGPer100Ml": null,
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["orange-peel", "cardamom", "coriander", "spice"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": false },
+      "defaultMeasureUnit": "dash",
+      "preparationId": null,
+      "sourceIds": ["iba-dry-martini", "seed-methodology"],
+      "dataNote": "A dash is not standardized; calibrate the dispenser in millilitres."
+    },
+    {
+      "id": "lemon-juice",
+      "name": "Fresh lemon juice",
+      "family": "juice",
+      "description": "Fresh juice with variable sugar and titratable acidity.",
+      "roleContributions": [
+        { "role": "acid", "intensity": 1, "rationale": "Provides strong citric-led sourness." },
+        { "role": "modifier", "intensity": 0.55, "rationale": "Citrus flavour materially shapes the formula." },
+        { "role": "aromatic", "intensity": 0.65, "rationale": "Fresh juice contributes volatile citrus notes." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 1.5, "typical": 2.5, "max": 3.5, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Fruit and season dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 45, "typical": 55, "max": 70, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use measured TA with stated endpoint and acid basis for a batch." },
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.02, "typical": 1.03, "max": 1.05, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["lemon", "citrus", "bright", "sour"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": true, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-whiskey-sour", "iba-sidecar", "iba-french-75", "seed-methodology"],
+      "dataNote": "Brix is apparent soluble solids, not exact sugar; batch testing is preferred."
+    },
+    {
+      "id": "lime-juice",
+      "name": "Fresh lime juice",
+      "family": "juice",
+      "description": "Fresh lime juice with variable sugar, acidity, and aromatic intensity.",
+      "roleContributions": [
+        { "role": "acid", "intensity": 1, "rationale": "Provides strong citric-led sourness." },
+        { "role": "modifier", "intensity": 0.65, "rationale": "Green citrus character strongly defines many drinks." },
+        { "role": "aromatic", "intensity": 0.75, "rationale": "Fresh juice contributes distinctive lime volatiles." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 1.5, "typical": 2.2, "max": 3.5, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Fruit and season dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 45, "typical": 58, "max": 70, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use measured TA with stated endpoint and acid basis for a batch." },
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.02, "typical": 1.03, "max": 1.05, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["lime", "green-citrus", "bright", "sour"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": true, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-daiquiri", "iba-margarita", "iba-last-word", "iba-mai-tai", "seed-methodology"],
+      "dataNote": "Brix is apparent soluble solids, not exact sugar; batch testing is preferred."
+    },
+    {
+      "id": "grapefruit-juice",
+      "name": "Fresh grapefruit juice",
+      "family": "juice",
+      "description": "Citrus juice combining sugar, acid, bitterness, and strong peel-adjacent aroma.",
+      "roleContributions": [
+        { "role": "modifier", "intensity": 0.85, "rationale": "Defines grapefruit-led drinks." },
+        { "role": "acid", "intensity": 0.5, "rationale": "Provides moderate citrus acidity." },
+        { "role": "sweetener", "intensity": 0.3, "rationale": "Contains meaningful natural sugar at larger doses." },
+        { "role": "bitter", "intensity": 0.35, "rationale": "Contributes characteristic grapefruit bitterness." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 6, "typical": 8, "max": 10, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Cultivar and season dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 8, "typical": 13, "max": 20, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use batch measurement." },
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.03, "typical": 1.04, "max": 1.06, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["grapefruit", "citrus", "bitter", "floral"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": true, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-paloma", "seed-methodology"],
+      "dataNote": "Medication interactions are outside recipe scoring and require separate consumer guidance."
+    },
+    {
+      "id": "orange-juice",
+      "name": "Fresh orange juice",
+      "family": "juice",
+      "description": "Sweet citrus juice with moderate acidity and pulp.",
+      "roleContributions": [
+        { "role": "lengthener", "intensity": 0.55, "rationale": "Often used at a substantial volume." },
+        { "role": "sweetener", "intensity": 0.45, "rationale": "Provides natural sugar." },
+        { "role": "acid", "intensity": 0.35, "rationale": "Provides gentler acidity than lemon or lime." },
+        { "role": "modifier", "intensity": 0.75, "rationale": "Adds dominant orange flavour." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 7, "typical": 9, "max": 11, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Cultivar and season dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 6, "typical": 9, "max": 14, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use batch measurement." },
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.03, "typical": 1.04, "max": 1.06, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["orange", "citrus", "sweet", "floral"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": true, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["seed-methodology"],
+      "dataNote": "Fine-strain before direct carbonation."
+    },
+    {
+      "id": "pineapple-juice",
+      "name": "Pineapple juice",
+      "family": "juice",
+      "description": "Tropical juice with high aroma, natural sugar, acid, pulp, and foam-forming potential.",
+      "roleContributions": [
+        { "role": "modifier", "intensity": 0.95, "rationale": "Strong pineapple flavour dominates at common doses." },
+        { "role": "sweetener", "intensity": 0.55, "rationale": "Contains substantial natural sugar." },
+        { "role": "acid", "intensity": 0.4, "rationale": "Contributes moderate fruit acidity." },
+        { "role": "texture", "intensity": 0.5, "rationale": "Pulp and agitation can add body and foam." },
+        { "role": "lengthener", "intensity": 0.5, "rationale": "Often contributes substantial bulk." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 10, "typical": 13, "max": 15, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Product and fruit dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 6, "typical": 9, "max": 12, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use batch measurement." },
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.04, "typical": 1.06, "max": 1.08, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["pineapple", "tropical", "ripe-fruit", "bright"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": true, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-mai-tai", "seed-methodology"],
+      "dataNote": "Fine-strain before direct carbonation; clarify if bubble retention is critical."
+    },
+    {
+      "id": "soda-water",
+      "name": "Soda water",
+      "family": "lengthener",
+      "description": "Cold carbonated water with no intentional sugar.",
+      "roleContributions": [
+        { "role": "lengthener", "intensity": 1, "rationale": "Adds bulk water and lowers concentration." },
+        { "role": "carbonation", "intensity": 1, "rationale": "Adds dissolved carbon dioxide and trigeminal bite." },
+        { "role": "dilution", "intensity": 0.8, "rationale": "Most of its contribution is water." },
+        { "role": "texture", "intensity": 0.3, "rationale": "Bubbles change mouthfeel." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Unsweetened soda water." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 0.997, "typical": 1, "max": 1.01, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": { "min": 2.5, "typical": 3.5, "max": 4, "confidence": "medium", "basis": "category-range", "sourceIds": ["uf-carbonation-guide"], "note": "Actual retention depends on package, temperature, opening, and mixing." },
+        "fatGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "proteinGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null }
+      },
+      "sensoryDescriptors": ["carbonated", "clean", "mineral"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": true, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-john-collins", "iba-americano", "uf-carbonation-guide", "seed-methodology"],
+      "dataNote": "Add after shaking; pressure calculations require actual temperature and equipment data."
+    },
+    {
+      "id": "tonic-water",
+      "name": "Tonic water",
+      "family": "lengthener",
+      "description": "Carbonated sweetened quinine-style mixer.",
+      "roleContributions": [
+        { "role": "lengthener", "intensity": 1, "rationale": "Usually contributes the majority of highball volume." },
+        { "role": "carbonation", "intensity": 0.9, "rationale": "Adds dissolved carbon dioxide." },
+        { "role": "bitter", "intensity": 0.55, "rationale": "Quinine-style bitterness remains perceptible." },
+        { "role": "sweetener", "intensity": 0.35, "rationale": "Standard products contain meaningful sugar." },
+        { "role": "modifier", "intensity": 0.45, "rationale": "Citrus and botanical flavour changes the base spirit." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Alcoholic specialty tonics require separate records." },
+        "sugarGPer100Ml": { "min": 4, "typical": 7.5, "max": 9, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Includes lower-sugar and standard styles." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": { "min": 2.5, "typical": 3.2, "max": 3.5, "confidence": "medium", "basis": "category-range", "sourceIds": ["uf-carbonation-guide"], "note": "Actual retention depends on service." },
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["quinine", "citrus", "bitter", "carbonated"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": true, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["uf-carbonation-guide", "seed-methodology"],
+      "dataNote": "Use label sugar and actual carbonation when available."
+    },
+    {
+      "id": "ginger-beer",
+      "name": "Ginger beer",
+      "family": "lengthener",
+      "description": "Carbonated ginger mixer represented as a nonalcoholic category prior.",
+      "roleContributions": [
+        { "role": "lengthener", "intensity": 1, "rationale": "Provides substantial bulk in a highball." },
+        { "role": "carbonation", "intensity": 0.85, "rationale": "Adds dissolved carbon dioxide." },
+        { "role": "sweetener", "intensity": 0.45, "rationale": "Standard products contain substantial sugar." },
+        { "role": "modifier", "intensity": 0.8, "rationale": "Ginger heat and aroma strongly affect the drink." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0.5, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Some fermented products contain trace alcohol; use label data." },
+        "sugarGPer100Ml": { "min": 5, "typical": 9.5, "max": 12, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Brand dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": { "min": 2.5, "typical": 3, "max": 3.5, "confidence": "low", "basis": "category-range", "sourceIds": ["uf-carbonation-guide", "seed-methodology"], "note": "Service retention is uncertain." },
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["ginger", "hot-spice", "citrus", "carbonated"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": true, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["uf-carbonation-guide", "seed-methodology"],
+      "dataNote": "A zero-proof claim requires product-specific ABV, not category rounding."
+    },
+    {
+      "id": "cola",
+      "name": "Cola",
+      "family": "lengthener",
+      "description": "Sweet carbonated cola mixer with caramel, spice, citrus, and caffeine-associated bitterness.",
+      "roleContributions": [
+        { "role": "lengthener", "intensity": 1, "rationale": "Provides most of the volume in a Cuba Libre." },
+        { "role": "carbonation", "intensity": 0.9, "rationale": "Adds strong dissolved carbonation." },
+        { "role": "sweetener", "intensity": 0.6, "rationale": "Standard cola carries a high sugar load." },
+        { "role": "modifier", "intensity": 0.75, "rationale": "Caramel, citrus, spice, and bitter notes reshape the base." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 9, "typical": 10.6, "max": 12, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Sugar-free cola requires a separate record." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": { "min": 3.5, "typical": 3.7, "max": 4, "confidence": "medium", "basis": "category-range", "sourceIds": ["uf-carbonation-guide"], "note": "Service retention is lower and uncertain." },
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["cola", "caramel", "citrus", "baking-spice"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": true, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-cuba-libre", "uf-carbonation-guide", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "grapefruit-soda",
+      "name": "Grapefruit soda",
+      "family": "lengthener",
+      "description": "Sweet carbonated grapefruit mixer used as a Paloma lengthener.",
+      "roleContributions": [
+        { "role": "lengthener", "intensity": 1, "rationale": "Provides the majority of a Paloma's non-ice volume." },
+        { "role": "carbonation", "intensity": 0.9, "rationale": "Adds dissolved carbon dioxide." },
+        { "role": "sweetener", "intensity": 0.55, "rationale": "Standard products carry substantial sugar." },
+        { "role": "modifier", "intensity": 0.85, "rationale": "Grapefruit aroma, acid, and bitterness define the drink." },
+        { "role": "bitter", "intensity": 0.3, "rationale": "Grapefruit peel character contributes bitterness." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Verify fermented or alcoholic products separately." },
+        "sugarGPer100Ml": { "min": 7, "typical": 10, "max": 12, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Brand dependent." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": { "min": 2, "typical": 5, "max": 10, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Product-specific measurement required." },
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": { "min": 2.5, "typical": 3.2, "max": 4, "confidence": "low", "basis": "category-range", "sourceIds": ["uf-carbonation-guide", "seed-methodology"], "note": "Service retention is uncertain." },
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["grapefruit", "citrus", "bitter", "carbonated"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": false, "carbonated": true, "perishable": false },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-paloma", "uf-carbonation-guide", "seed-methodology"],
+      "dataNote": null
+    },
+    {
+      "id": "pasteurized-egg-white",
+      "name": "Pasteurized egg white",
+      "family": "texture",
+      "description": "Pasteurized liquid egg white used for foam and texture in raw-service drinks.",
+      "roleContributions": [
+        { "role": "texture", "intensity": 1, "rationale": "Proteins unfold during agitation and support foam." },
+        { "role": "modifier", "intensity": 0.2, "rationale": "Changes aroma release, appearance, and mouthfeel." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 0.5, "typical": 0.7, "max": 1, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Supplier specification preferred." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.02, "typical": 1.03, "max": 1.05, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": { "min": 0, "typical": 0.2, "max": 0.5, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Fat contamination reduces foam performance." },
+        "proteinGPer100Ml": { "min": 9, "typical": 10.5, "max": 12, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Supplier specification preferred." }
+      },
+      "sensoryDescriptors": ["foamy", "silky", "neutral"],
+      "physical": { "containsDairy": false, "containsEgg": true, "fatBearing": false, "particulate": false, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-whiskey-sour", "iba-ramos-fizz", "fda-egg-safety", "seed-methodology"],
+      "dataNote": "Pasteurized product is required for raw-service seed formulations."
+    },
+    {
+      "id": "pasteurized-whole-egg",
+      "name": "Pasteurized whole egg",
+      "family": "texture",
+      "description": "Pasteurized whole egg used in flips and rich emulsified drinks.",
+      "roleContributions": [
+        { "role": "texture", "intensity": 1, "rationale": "Protein and yolk fat create rich body and emulsion." },
+        { "role": "modifier", "intensity": 0.3, "rationale": "Adds egg richness and changes aroma release." },
+        { "role": "sweetener", "intensity": 0.05, "rationale": "Only a trace contribution; retained to avoid assuming sensory neutrality." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 0.3, "typical": 0.7, "max": 1, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 1.02, "typical": 1.03, "max": 1.05, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": { "min": 9, "typical": 10.5, "max": 12, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Supplier specification preferred." },
+        "proteinGPer100Ml": { "min": 11, "typical": 12.5, "max": 14, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Supplier specification preferred." }
+      },
+      "sensoryDescriptors": ["rich", "custard", "silky"],
+      "physical": { "containsDairy": false, "containsEgg": true, "fatBearing": true, "particulate": false, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "piece",
+      "preparationId": null,
+      "sourceIds": ["fda-egg-safety", "seed-methodology"],
+      "dataNote": "One egg is not a standardized volume; recipes should state measured mass or volume where precision matters."
+    },
+    {
+      "id": "heavy-cream",
+      "name": "Heavy cream",
+      "family": "texture",
+      "description": "High-fat dairy cream used in rich shaken or built drinks.",
+      "roleContributions": [
+        { "role": "texture", "intensity": 1, "rationale": "Fat and milk solids add viscosity and richness." },
+        { "role": "modifier", "intensity": 0.55, "rationale": "Dairy softens aroma and changes perceived sweetness and acid." },
+        { "role": "sweetener", "intensity": 0.1, "rationale": "Contains a small lactose contribution." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 2, "typical": 3, "max": 4, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Supplier specification preferred." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 0.98, "typical": 0.99, "max": 1.01, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": { "min": 35, "typical": 36, "max": 40, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use package nutrition data." },
+        "proteinGPer100Ml": { "min": 1.5, "typical": 2, "max": 3, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Use package nutrition data." }
+      },
+      "sensoryDescriptors": ["dairy", "creamy", "rich", "silky"],
+      "physical": { "containsDairy": true, "containsEgg": false, "fatBearing": true, "particulate": false, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["iba-ramos-fizz", "guelph-milk-proteins", "seed-methodology"],
+      "dataNote": "Acid and ethanol compatibility depends on concentration, temperature, order, and intended technique."
+    },
+    {
+      "id": "coconut-cream",
+      "name": "Unsweetened coconut cream",
+      "family": "texture",
+      "description": "Fat-rich coconut emulsion distinguished from sweetened cream of coconut.",
+      "roleContributions": [
+        { "role": "texture", "intensity": 0.95, "rationale": "Fat and coconut solids create richness and body." },
+        { "role": "modifier", "intensity": 0.85, "rationale": "Adds a dominant coconut profile." },
+        { "role": "aromatic", "intensity": 0.65, "rationale": "Provides tropical coconut aroma." },
+        { "role": "sweetener", "intensity": 0.15, "rationale": "Unsweetened products still contain some natural carbohydrate." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 2, "typical": 4, "max": 8, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Sweetened cream of coconut is not represented by this record." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": null,
+        "carbonationVolumes": null,
+        "fatGPer100Ml": { "min": 18, "typical": 22, "max": 25, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Brand dependent." },
+        "proteinGPer100Ml": { "min": 1, "typical": 2, "max": 3, "confidence": "low", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null }
+      },
+      "sensoryDescriptors": ["coconut", "tropical", "creamy", "rich"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": true, "particulate": true, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["seed-methodology"],
+      "dataNote": "Emulsion separation and package composition require brand-level handling."
+    },
+    {
+      "id": "black-tea",
+      "name": "Strong brewed black tea",
+      "family": "lengthener",
+      "description": "Unsweetened brewed tea used as a low/no-ABV source of tannin, aroma, and length.",
+      "roleContributions": [
+        { "role": "lengthener", "intensity": 0.8, "rationale": "Adds water and volume." },
+        { "role": "bitter", "intensity": 0.45, "rationale": "Tea polyphenols provide bitterness and astringency." },
+        { "role": "texture", "intensity": 0.3, "rationale": "Astringency supplies drying structure despite low solids." },
+        { "role": "aromatic", "intensity": 0.45, "rationale": "Adds floral, malt, and dried-leaf notes." }
+      ],
+      "composition": {
+        "abvPercent": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "sugarGPer100Ml": { "min": 0, "typical": 0, "max": 0, "confidence": "high", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": "Unsweetened infusion." },
+        "sugarGPer100G": null,
+        "titratableAcidityGPerL": null,
+        "saltGPerL": null,
+        "densityGPerMl": { "min": 0.997, "typical": 1, "max": 1.01, "confidence": "medium", "basis": "category-range", "sourceIds": ["seed-methodology"], "note": null },
+        "carbonationVolumes": null,
+        "fatGPer100Ml": null,
+        "proteinGPer100Ml": null
+      },
+      "sensoryDescriptors": ["black-tea", "tannin", "malt", "dried-leaf"],
+      "physical": { "containsDairy": false, "containsEgg": false, "fatBearing": false, "particulate": true, "carbonated": false, "perishable": true },
+      "defaultMeasureUnit": "ml",
+      "preparationId": null,
+      "sourceIds": ["seed-methodology"],
+      "dataNote": "Brew strength, tea identity, temperature, and holding time require batch metadata."
+    }
+  ]
+}

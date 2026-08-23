@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "techniques": [
+    {
+      "id": "build",
+      "name": "Build",
+      "description": "Combine directly in the serving glass with minimal agitation.",
+      "aeration": 0.05,
+      "defaultDilutionRatio": { "min": 0.15, "max": 0.3 },
+      "suitableFor": ["Highballs, spritzes, and drinks whose carbonated ingredient is added in the glass."],
+      "unsuitableFor": ["Mixtures requiring emulsification or vigorous integration."],
+      "steps": ["Add noncarbonated ingredients to the glass.", "Add ice when specified.", "Add carbonation last and stir gently."],
+      "sourceIds": ["seed-methodology", "cooking-issues-dilution-one"]
+    },
+    {
+      "id": "stir",
+      "name": "Stir",
+      "description": "Chill and dilute a clear, homogeneous mixture while limiting aeration.",
+      "aeration": 0.1,
+      "defaultDilutionRatio": { "min": 0.35, "max": 0.49 },
+      "suitableFor": ["Clear spirit-forward mixtures without juice, dairy, egg, puree, or carbonation."],
+      "unsuitableFor": ["Protein foams, emulsions, and particle-rich juices."],
+      "steps": ["Add ingredients and cold cubed ice to a mixing vessel.", "Stir until the intended temperature and dilution are reached.", "Strain promptly."],
+      "sourceIds": ["seed-methodology", "cooking-issues-dilution-one", "cooking-issues-dilution-two"]
+    },
+    {
+      "id": "shake",
+      "name": "Shake",
+      "description": "Chill, dilute, aerate, and integrate a noncarbonated mixture.",
+      "aeration": 0.75,
+      "defaultDilutionRatio": { "min": 0.45, "max": 0.6 },
+      "suitableFor": ["Citrus, juice, syrup, puree, and other mixtures where aeration is acceptable."],
+      "unsuitableFor": ["Sealed agitation of carbonated liquids."],
+      "steps": ["Add all noncarbonated liquid ingredients to a shaker.", "Add cold ice and shake vigorously.", "Strain immediately into the specified glass."],
+      "sourceIds": ["seed-methodology", "cooking-issues-dilution-one", "cooking-issues-dilution-two"]
+    },
+    {
+      "id": "shake-and-top",
+      "name": "Shake and top",
+      "description": "Shake the still portion, strain, then add a carbonated ingredient without sealing it in the shaker.",
+      "aeration": 0.7,
+      "defaultDilutionRatio": { "min": 0.45, "max": 0.6 },
+      "suitableFor": ["Fizzes, Collinses, and sparkling sours."],
+      "unsuitableFor": ["Any procedure that shakes the carbonated top in a closed tin."],
+      "steps": ["Shake only the noncarbonated ingredients with ice.", "Strain into the serving glass.", "Add the cold carbonated ingredient and stir only enough to combine."],
+      "sourceIds": ["seed-methodology", "uf-carbonation-guide"]
+    },
+    {
+      "id": "dry-wet-shake",
+      "name": "Dry then wet shake",
+      "description": "Agitate a pasteurized egg or other approved foamer without ice, then shake with ice for chilling and dilution.",
+      "aeration": 1,
+      "defaultDilutionRatio": { "min": 0.4, "max": 0.55 },
+      "suitableFor": ["Egg-white and whole-egg drinks requiring foam."],
+      "unsuitableFor": ["Carbonated ingredients and unpasteurized raw egg."],
+      "steps": ["Combine still ingredients with pasteurized egg in a clean shaker.", "Shake without ice to establish foam.", "Add ice, shake again, and strain immediately."],
+      "sourceIds": ["seed-methodology", "fda-egg-safety"]
+    },
+    {
+      "id": "swizzle",
+      "name": "Swizzle",
+      "description": "Agitate a drink rapidly through crushed or pebble ice in its serving glass.",
+      "aeration": 0.45,
+      "defaultDilutionRatio": { "min": 0.45, "max": 0.75 },
+      "suitableFor": ["Tropical and tall drinks designed for crushed ice and continuing service dilution."],
+      "unsuitableFor": ["Clear served-up drinks and sealed carbonation."],
+      "steps": ["Add ingredients and part of the crushed ice to the glass.", "Swizzle until cold and frosted.", "Top with additional crushed ice."],
+      "sourceIds": ["seed-methodology"]
+    },
+    {
+      "id": "blend",
+      "name": "Blend",
+      "description": "Use controlled mechanical shear with a measured mass of ice.",
+      "aeration": 0.85,
+      "defaultDilutionRatio": { "min": 0.7, "max": 0.95 },
+      "suitableFor": ["Frozen and intentionally textured drinks."],
+      "unsuitableFor": ["Uncontrolled hot liquids or sealed carbonation."],
+      "steps": ["Add liquid ingredients and measured ice to the blender.", "Blend only until the target crystal texture is reached.", "Serve immediately before separation or melting changes the profile."],
+      "sourceIds": ["seed-methodology", "cooking-issues-dilution-two"]
+    }
+  ],
+  "glassware": [
+    { "id": "old-fashioned-glass", "name": "Old-fashioned glass", "nominalCapacityMl": 300, "servedUp": false, "suitableIceIds": ["large-cube", "cubed", "crushed"], "notes": "Short service for spirit-forward or tropical drinks." },
+    { "id": "coupe", "name": "Coupe", "nominalCapacityMl": 180, "servedUp": true, "suitableIceIds": ["none"], "notes": "Stemmed up-service glass; capacity varies substantially." },
+    { "id": "cocktail-glass", "name": "Cocktail glass", "nominalCapacityMl": 180, "servedUp": true, "suitableIceIds": ["none"], "notes": "Conical stemmed up-service glass." },
+    { "id": "nick-and-nora", "name": "Nick and Nora glass", "nominalCapacityMl": 150, "servedUp": true, "suitableIceIds": ["none"], "notes": "Compact stemmed glass for chilled served-up drinks." },
+    { "id": "highball-glass", "name": "Highball glass", "nominalCapacityMl": 300, "servedUp": false, "suitableIceIds": ["cubed", "cracked"], "notes": "Tall glass for lengthened drinks." },
+    { "id": "collins-glass", "name": "Collins glass", "nominalCapacityMl": 360, "servedUp": false, "suitableIceIds": ["cubed", "cracked"], "notes": "Narrow tall glass suited to carbonated long drinks." },
+    { "id": "flute", "name": "Flute", "nominalCapacityMl": 180, "servedUp": true, "suitableIceIds": ["none"], "notes": "Stemmed sparkling-wine service; avoid overfilling." },
+    { "id": "wine-glass", "name": "Wine glass", "nominalCapacityMl": 450, "servedUp": false, "suitableIceIds": ["cubed"], "notes": "Large bowl suitable for a built spritz." },
+    { "id": "fizz-glass", "name": "Fizz glass", "nominalCapacityMl": 240, "servedUp": true, "suitableIceIds": ["none"], "notes": "Small tall glass for a fizz served without ice." }
+  ],
+  "ice": [
+    { "id": "none", "name": "No service ice", "serviceDilution": "none", "notes": "Drink is strained or built without ice; preparation dilution still applies." },
+    { "id": "large-cube", "name": "Large cube", "serviceDilution": "slow", "notes": "Low surface-area service ice; actual melt depends on temperature and time." },
+    { "id": "cubed", "name": "Cubed ice", "serviceDilution": "moderate", "notes": "General-purpose service ice with continuing dilution." },
+    { "id": "cracked", "name": "Cracked ice", "serviceDilution": "moderate", "notes": "Irregular pieces provide rapid chilling and moderate continuing melt." },
+    { "id": "crushed", "name": "Crushed or pebble ice", "serviceDilution": "fast", "notes": "High surface area; model a changing drink over service time." }
+  ]
+}

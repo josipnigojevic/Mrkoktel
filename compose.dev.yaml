@@ -1,0 +1,17 @@
+services:
+  app:
+    build:
+      target: tools
+    command: ["pnpm", "dev", "--hostname", "0.0.0.0"]
+    working_dir: /app
+    volumes:
+      - .:/app
+      - dev_node_modules:/app/node_modules
+      - dev_next:/app/.next
+    environment:
+      NODE_ENV: development
+      REQUIRE_DATABASE: "false"
+
+volumes:
+  dev_node_modules:
+  dev_next:

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "preparations": [
+    {
+      "id": "prepare-simple-syrup-1-1",
+      "name": "Simple syrup, 1:1 by mass",
+      "outputIngredientId": "simple-syrup-1-1",
+      "inputs": [
+        { "ingredientId": "white-sugar", "label": "White granulated sugar", "amount": { "value": 500, "unit": "g" } },
+        { "ingredientId": "still-water", "label": "Water", "amount": { "value": 500, "unit": "g" } }
+      ],
+      "expectedYield": null,
+      "methodSteps": ["Combine equal masses of sugar and water in a clean vessel.", "Stir until fully dissolved; use only enough gentle heat to assist dissolution if needed.", "Cool before measuring by volume and transfer to a clean labelled container."],
+      "controlPoints": ["The ratio is by mass, not volume.", "Record actual yield and density when precision matters."],
+      "storage": { "mode": "refrigerated", "validatedShelfLifeHours": null, "note": "No validated shelf life is asserted; follow a documented food-safety plan and discard on spoilage." },
+      "sourceIds": ["icumsa-brix-definition", "seed-methodology"]
+    },
+    {
+      "id": "prepare-rich-syrup-2-1",
+      "name": "Rich syrup, 2:1 by mass",
+      "outputIngredientId": "rich-syrup-2-1",
+      "inputs": [
+        { "ingredientId": "white-sugar", "label": "White granulated sugar", "amount": { "value": 1000, "unit": "g" } },
+        { "ingredientId": "still-water", "label": "Water", "amount": { "value": 500, "unit": "g" } }
+      ],
+      "expectedYield": null,
+      "methodSteps": ["Combine two parts sugar with one part water by mass.", "Use gentle heat and stirring only until dissolved.", "Cool, record actual yield, and transfer to a clean labelled container."],
+      "controlPoints": ["Evaporation changes concentration, so avoid prolonged boiling.", "The theoretical sucrose mass fraction is 66.7 percent before process loss."],
+      "storage": { "mode": "refrigerated", "validatedShelfLifeHours": null, "note": "No validated shelf life is asserted; follow a documented food-safety plan and discard on spoilage." },
+      "sourceIds": ["icumsa-brix-definition", "seed-methodology"]
+    },
+    {
+      "id": "prepare-honey-syrup-3-1",
+      "name": "Honey syrup, 3:1 by mass",
+      "outputIngredientId": "honey-syrup-3-1",
+      "inputs": [
+        { "ingredientId": "honey", "label": "Honey", "amount": { "value": 750, "unit": "g" } },
+        { "ingredientId": "still-water", "label": "Water", "amount": { "value": 250, "unit": "g" } }
+      ],
+      "expectedYield": null,
+      "methodSteps": ["Combine three parts honey with one part water by mass.", "Stir with gentle warmth until uniform without boiling.", "Cool and transfer to a clean labelled container."],
+      "controlPoints": ["Honey composition varies by batch; measured Brix is an apparent-solids control, not exact sugar identity.", "Record the honey lot and actual yield."],
+      "storage": { "mode": "refrigerated", "validatedShelfLifeHours": null, "note": "Diluting honey removes its original stability assumptions; no validated shelf life is asserted." },
+      "sourceIds": ["icumsa-brix-definition", "seed-methodology"]
+    },
+    {
+      "id": "prepare-saline-solution-20",
+      "name": "Saline solution, 20 percent by mass",
+      "outputIngredientId": "saline-solution-20",
+      "inputs": [
+        { "ingredientId": "fine-sea-salt", "label": "Fine food-grade salt", "amount": { "value": 20, "unit": "g" } },
+        { "ingredientId": "still-water", "label": "Water", "amount": { "value": 80, "unit": "g" } }
+      ],
+      "expectedYield": null,
+      "methodSteps": ["Weigh salt and water into a clean vessel.", "Stir until completely dissolved.", "Transfer to a labelled dropper bottle that states concentration by mass."],
+      "controlPoints": ["Dose by measured drops or millilitres, never by an undefined dash.", "Calculate final salt in grams per litre of drink."],
+      "storage": { "mode": "refrigerated", "validatedShelfLifeHours": null, "note": "No validated shelf life is asserted; keep the dispenser clean and replace if contaminated." },
+      "sourceIds": ["seed-methodology"]
+    },
+    {
+      "id": "prepare-orgeat-syrup",
+      "name": "Almond orgeat working syrup",
+      "outputIngredientId": "orgeat-syrup",
+      "inputs": [
+        { "ingredientId": null, "label": "Unsweetened almond milk", "amount": { "value": 500, "unit": "ml" } },
+        { "ingredientId": "white-sugar", "label": "White granulated sugar", "amount": { "value": 500, "unit": "g" } },
+        { "ingredientId": "orange-flower-water", "label": "Orange flower water", "amount": { "value": 5, "unit": "ml" } }
+      ],
+      "expectedYield": null,
+      "methodSteps": ["Warm almond milk gently and dissolve the sugar without boiling.", "Cool before adding orange flower water.", "Record the final mass and transfer to a clean labelled container."],
+      "controlPoints": ["Nut allergens must remain attached to every derived use.", "Commercial almond-milk composition varies; replace seed estimates with batch measurements."],
+      "storage": { "mode": "refrigerated", "validatedShelfLifeHours": null, "note": "Perishable allergen-containing preparation; no validated shelf life is asserted." },
+      "sourceIds": ["seed-methodology", "iba-mai-tai"]
+    }
+  ]
+}

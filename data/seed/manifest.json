@@ -1,0 +1,7 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "2026.08.23-seed.1",
+  "description": "Reviewed starter knowledge for cocktail calculation, reference formulations, substitutions, and deterministic generation.",
+  "quantitativePolicy": "Ranges describe representative categories or explicitly defined preparations, never every brand. Calculated outputs must propagate ranges and confidence.",
+  "unknownValuePolicy": "null-not-zero"
+}

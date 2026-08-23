@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env
+.env.local
+coverage/
+playwright-report/
+test-results/
+output/
+tmp/
+*.log
+.DS_Store
+data/imports/raw/
+data/imports/cache/
+data/imports/reports/*.json
+!data/imports/reports/.gitkeep

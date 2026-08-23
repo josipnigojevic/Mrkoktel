@@ -1,0 +1,380 @@
+{
+  "schemaVersion": "1.0.0",
+  "formulations": [
+    {
+      "id": "iba-daiquiri-reference",
+      "name": "Daiquiri",
+      "archetype": "sour",
+      "components": [
+        { "ingredientId": "white-rum", "amount": { "value": 60, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "lime-juice", "amount": { "value": 20, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "white-sugar", "amount": { "value": 2, "unit": "barspoon" }, "optional": false, "stage": "pre-chill", "note": "IBA specifies superfine sugar; barspoon mass must be locally calibrated." }
+      ],
+      "techniqueIds": ["shake"],
+      "methodSteps": ["Dissolve the sugar with the lime juice in the shaker.", "Add rum and ice, shake until chilled, then strain into the cold glass."],
+      "glasswareId": "coupe",
+      "iceId": "none",
+      "garnish": null,
+      "sourceIds": ["iba-daiquiri"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased; quantities follow the cited IBA page."
+    },
+    {
+      "id": "iba-whiskey-sour-reference",
+      "name": "Whiskey Sour",
+      "archetype": "sour",
+      "components": [
+        { "ingredientId": "bourbon", "amount": { "value": 45, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "lemon-juice", "amount": { "value": 25, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "simple-syrup-1-1", "amount": { "value": 20, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "The seed preparation makes the syrup concentration explicit." },
+        { "ingredientId": "pasteurized-egg-white", "amount": { "value": 20, "unit": "ml" }, "optional": true, "stage": "pre-chill", "note": "IBA lists egg white as optional; this dataset requires pasteurized product." }
+      ],
+      "techniqueIds": ["shake", "dry-wet-shake"],
+      "methodSteps": ["If using egg white, foam the still ingredients before the ice shake.", "Shake with ice, then strain either over fresh ice or into a chilled glass according to the chosen service."],
+      "glasswareId": "old-fashioned-glass",
+      "iceId": "cubed",
+      "garnish": "Half orange slice and a cocktail cherry, following the cited reference.",
+      "sourceIds": ["iba-whiskey-sour", "fda-egg-safety"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Egg handling is tightened for food safety; method is paraphrased."
+    },
+    {
+      "id": "iba-margarita-reference",
+      "name": "Margarita",
+      "archetype": "daisy",
+      "components": [
+        { "ingredientId": "tequila-blanco", "amount": { "value": 50, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "IBA specifies 100 percent agave tequila." },
+        { "ingredientId": "orange-liqueur", "amount": { "value": 20, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Use product-level sugar and ABV where known." },
+        { "ingredientId": "lime-juice", "amount": { "value": 15, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." }
+      ],
+      "techniqueIds": ["shake"],
+      "methodSteps": ["Prepare the optional salt treatment on only part of the rim.", "Shake liquid ingredients with ice and strain into the glass."],
+      "glasswareId": "cocktail-glass",
+      "iceId": "none",
+      "garnish": "Optional half salt rim.",
+      "sourceIds": ["iba-margarita"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-sidecar-reference",
+      "name": "Sidecar",
+      "archetype": "daisy",
+      "components": [
+        { "ingredientId": "cognac", "amount": { "value": 50, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "orange-liqueur", "amount": { "value": 20, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "lemon-juice", "amount": { "value": 20, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." }
+      ],
+      "techniqueIds": ["shake"],
+      "methodSteps": ["Shake all liquid ingredients with ice.", "Strain into a chilled cocktail glass."],
+      "glasswareId": "cocktail-glass",
+      "iceId": "none",
+      "garnish": null,
+      "sourceIds": ["iba-sidecar"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-old-fashioned-reference",
+      "name": "Old Fashioned",
+      "archetype": "old-fashioned",
+      "components": [
+        { "ingredientId": "bourbon", "amount": { "value": 45, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": "IBA permits bourbon or rye; bourbon is the selected reference branch." },
+        { "ingredientId": "white-sugar", "amount": { "value": 4, "unit": "g" }, "optional": false, "stage": "pre-chill", "note": "Operational mass for one sugar-cube-equivalent; calibrate the local cube." },
+        { "ingredientId": "aromatic-bitters", "amount": { "value": 2, "unit": "dash" }, "optional": false, "stage": "pre-chill", "note": "Dash volume must be locally calibrated." },
+        { "ingredientId": "still-water", "amount": { "value": 3, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "A small dissolution dose; further water arrives from ice." }
+      ],
+      "techniqueIds": ["build"],
+      "methodSteps": ["Wet the sugar with bitters and a small amount of water in the glass, then dissolve it.", "Add whiskey and ice, stirring in the glass until integrated and chilled."],
+      "glasswareId": "old-fashioned-glass",
+      "iceId": "large-cube",
+      "garnish": "Orange slice or zest and a cocktail cherry, following the cited reference.",
+      "sourceIds": ["iba-old-fashioned"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "IBA specifies one sugar cube and a few dashes of water; gram and millilitre values are explicit operational assumptions, not canonical measurements."
+    },
+    {
+      "id": "iba-manhattan-reference",
+      "name": "Manhattan",
+      "archetype": "aromatized-wine",
+      "components": [
+        { "ingredientId": "rye-whiskey", "amount": { "value": 50, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "sweet-vermouth", "amount": { "value": 20, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "aromatic-bitters", "amount": { "value": 1, "unit": "dash" }, "optional": false, "stage": "pre-chill", "note": "Dash volume must be locally calibrated." }
+      ],
+      "techniqueIds": ["stir"],
+      "methodSteps": ["Stir the liquid ingredients with ice until chilled and appropriately diluted.", "Strain into a chilled cocktail glass."],
+      "glasswareId": "cocktail-glass",
+      "iceId": "none",
+      "garnish": "Cocktail cherry.",
+      "sourceIds": ["iba-manhattan"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-dry-martini-reference",
+      "name": "Dry Martini",
+      "archetype": "aromatized-wine",
+      "components": [
+        { "ingredientId": "london-dry-gin", "amount": { "value": 60, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "dry-vermouth", "amount": { "value": 10, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null }
+      ],
+      "techniqueIds": ["stir"],
+      "methodSteps": ["Stir gin and vermouth with ice until cold and diluted to the intended profile.", "Strain into a chilled cocktail glass."],
+      "glasswareId": "cocktail-glass",
+      "iceId": "none",
+      "garnish": "Expressed lemon peel oil or a green olive.",
+      "sourceIds": ["iba-dry-martini"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-negroni-reference",
+      "name": "Negroni",
+      "archetype": "bitter-aperitif",
+      "components": [
+        { "ingredientId": "london-dry-gin", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": null },
+        { "ingredientId": "red-bitter-aperitif", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": null },
+        { "ingredientId": "sweet-vermouth", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": null }
+      ],
+      "techniqueIds": ["build"],
+      "methodSteps": ["Add all ingredients to an ice-filled old-fashioned glass.", "Stir gently in the serving glass to chill and combine."],
+      "glasswareId": "old-fashioned-glass",
+      "iceId": "large-cube",
+      "garnish": "Half orange slice.",
+      "sourceIds": ["iba-negroni"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-boulevardier-reference",
+      "name": "Boulevardier",
+      "archetype": "bitter-aperitif",
+      "components": [
+        { "ingredientId": "rye-whiskey", "amount": { "value": 45, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "IBA permits bourbon or rye; rye is the selected reference branch." },
+        { "ingredientId": "red-bitter-aperitif", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "sweet-vermouth", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null }
+      ],
+      "techniqueIds": ["stir"],
+      "methodSteps": ["Stir the ingredients with ice until chilled and diluted.", "Strain into a chilled cocktail glass."],
+      "glasswareId": "cocktail-glass",
+      "iceId": "none",
+      "garnish": "Orange zest, optionally lemon zest.",
+      "sourceIds": ["iba-boulevardier"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-john-collins-reference",
+      "name": "John Collins",
+      "archetype": "collins",
+      "components": [
+        { "ingredientId": "london-dry-gin", "amount": { "value": 45, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "lemon-juice", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "simple-syrup-1-1", "amount": { "value": 15, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "soda-water", "amount": { "value": 60, "unit": "ml" }, "optional": false, "stage": "post-chill", "note": "Add without shaking." }
+      ],
+      "techniqueIds": ["shake-and-top"],
+      "methodSteps": ["Shake the still ingredients with ice and strain into an ice-filled highball glass.", "Add soda water and stir gently."],
+      "glasswareId": "highball-glass",
+      "iceId": "cubed",
+      "garnish": "Lemon slice and a cocktail cherry.",
+      "sourceIds": ["iba-john-collins"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-gin-fizz-reference",
+      "name": "Gin Fizz",
+      "archetype": "fizz",
+      "components": [
+        { "ingredientId": "london-dry-gin", "amount": { "value": 45, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "lemon-juice", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "simple-syrup-1-1", "amount": { "value": 10, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "soda-water", "amount": { "value": 1, "unit": "splash" }, "optional": false, "stage": "post-chill", "note": "IBA specifies a splash rather than a fixed volume; retain that uncertainty." }
+      ],
+      "techniqueIds": ["shake-and-top"],
+      "methodSteps": ["Shake gin, lemon, and syrup with ice, then strain into a chilled fizz glass without ice.", "Finish with a splash of soda water."],
+      "glasswareId": "fizz-glass",
+      "iceId": "none",
+      "garnish": "Lemon slice; optional lemon zest.",
+      "sourceIds": ["iba-gin-fizz"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "A splash is intentionally not converted to invented millilitres."
+    },
+    {
+      "id": "iba-french-75-reference",
+      "name": "French 75",
+      "archetype": "sparkling-sour",
+      "components": [
+        { "ingredientId": "london-dry-gin", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "lemon-juice", "amount": { "value": 15, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "simple-syrup-1-1", "amount": { "value": 15, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "brut-sparkling-wine", "amount": { "value": 60, "unit": "ml" }, "optional": false, "stage": "post-chill", "note": "Add after shaking." }
+      ],
+      "techniqueIds": ["shake-and-top"],
+      "methodSteps": ["Shake gin, lemon, and syrup with ice, then fine-strain into a flute.", "Add the cold sparkling wine without vigorous agitation."],
+      "glasswareId": "flute",
+      "iceId": "none",
+      "garnish": null,
+      "sourceIds": ["iba-french-75"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-americano-reference",
+      "name": "Americano",
+      "archetype": "spritz",
+      "components": [
+        { "ingredientId": "red-bitter-aperitif", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": null },
+        { "ingredientId": "sweet-vermouth", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": null },
+        { "ingredientId": "soda-water", "amount": { "value": 1, "unit": "splash" }, "optional": false, "stage": "post-chill", "note": "IBA specifies a splash rather than fixed volume." }
+      ],
+      "techniqueIds": ["build"],
+      "methodSteps": ["Build the bitter aperitif and vermouth over ice in the serving glass.", "Add a splash of soda and stir gently."],
+      "glasswareId": "old-fashioned-glass",
+      "iceId": "cubed",
+      "garnish": "Half orange slice and lemon zest.",
+      "sourceIds": ["iba-americano"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "A splash is intentionally not converted to invented millilitres."
+    },
+    {
+      "id": "iba-spritz-reference",
+      "name": "Spritz",
+      "archetype": "spritz",
+      "components": [
+        { "ingredientId": "brut-sparkling-wine", "amount": { "value": 90, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": "IBA specifies Prosecco; the dataset records the broader functional category." },
+        { "ingredientId": "red-bitter-aperitif", "amount": { "value": 60, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": "IBA specifies Aperol; the dataset records the broader functional category." },
+        { "ingredientId": "soda-water", "amount": { "value": 1, "unit": "splash" }, "optional": false, "stage": "post-chill", "note": "IBA specifies a splash rather than fixed volume." }
+      ],
+      "techniqueIds": ["build"],
+      "methodSteps": ["Build over ice in a wine glass, adding sparkling wine and bitter aperitif.", "Finish with a splash of soda and stir gently."],
+      "glasswareId": "wine-glass",
+      "iceId": "cubed",
+      "garnish": "Orange slice.",
+      "sourceIds": ["iba-spritz"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Category ingredient records preserve portability; the note retains IBA's product-level wording."
+    },
+    {
+      "id": "iba-cuba-libre-reference",
+      "name": "Cuba Libre",
+      "archetype": "highball",
+      "components": [
+        { "ingredientId": "white-rum", "amount": { "value": 50, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": null },
+        { "ingredientId": "cola", "amount": { "value": 120, "unit": "ml" }, "optional": false, "stage": "post-chill", "note": "Add without sealed agitation." },
+        { "ingredientId": "lime-juice", "amount": { "value": 10, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": "Freshly squeezed." }
+      ],
+      "techniqueIds": ["build"],
+      "methodSteps": ["Add rum and lime to an ice-filled highball glass.", "Add cola and stir gently enough to combine."],
+      "glasswareId": "highball-glass",
+      "iceId": "cubed",
+      "garnish": "Lime wedge.",
+      "sourceIds": ["iba-cuba-libre"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-paloma-reference",
+      "name": "Paloma",
+      "archetype": "highball",
+      "components": [
+        { "ingredientId": "tequila-blanco", "amount": { "value": 50, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": "IBA specifies 100 percent agave tequila." },
+        { "ingredientId": "grapefruit-soda", "amount": { "value": 100, "unit": "ml" }, "optional": false, "stage": "post-chill", "note": "Add without sealed agitation." },
+        { "ingredientId": "lime-juice", "amount": { "value": 5, "unit": "ml" }, "optional": false, "stage": "during-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "fine-sea-salt", "amount": { "value": 1, "unit": "pinch" }, "optional": false, "stage": "during-chill", "note": "IBA specifies a pinch; weigh locally for precise salinity." }
+      ],
+      "techniqueIds": ["build"],
+      "methodSteps": ["Add tequila, lime, and salt to an ice-filled highball glass.", "Add grapefruit soda and stir gently."],
+      "glasswareId": "highball-glass",
+      "iceId": "cubed",
+      "garnish": "Lime slice.",
+      "sourceIds": ["iba-paloma"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "The pinch remains a nonstandard unit until locally calibrated."
+    },
+    {
+      "id": "iba-last-word-reference",
+      "name": "Last Word",
+      "archetype": "equal-parts",
+      "components": [
+        { "ingredientId": "london-dry-gin", "amount": { "value": 22.5, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "green-herbal-liqueur", "amount": { "value": 22.5, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Category record corresponding to the named IBA ingredient." },
+        { "ingredientId": "maraschino-liqueur", "amount": { "value": 22.5, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "lime-juice", "amount": { "value": 22.5, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." }
+      ],
+      "techniqueIds": ["shake"],
+      "methodSteps": ["Shake all ingredients with ice.", "Strain into a chilled cocktail glass."],
+      "glasswareId": "cocktail-glass",
+      "iceId": "none",
+      "garnish": null,
+      "sourceIds": ["iba-last-word"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased."
+    },
+    {
+      "id": "iba-ramos-fizz-reference",
+      "name": "Ramos Fizz",
+      "archetype": "fizz",
+      "components": [
+        { "ingredientId": "london-dry-gin", "amount": { "value": 45, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "lime-juice", "amount": { "value": 15, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "lemon-juice", "amount": { "value": 15, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "simple-syrup-1-1", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "heavy-cream", "amount": { "value": 60, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Intentional contextual acid-and-dairy use." },
+        { "ingredientId": "pasteurized-egg-white", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Pasteurized product required by this dataset." },
+        { "ingredientId": "orange-flower-water", "amount": { "value": 3, "unit": "dash" }, "optional": false, "stage": "pre-chill", "note": "Dispenser must be calibrated." },
+        { "ingredientId": "soda-water", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "post-chill", "note": "Add after all shaking." }
+      ],
+      "techniqueIds": ["dry-wet-shake", "shake-and-top"],
+      "methodSteps": ["Combine all still ingredients and shake without ice to establish an emulsion and foam.", "Add ice and shake again until cold, then strain into a fizz glass.", "Settle briefly, add soda in stages, and allow the foam to rise without sealing or shaking the carbonated liquid."],
+      "glasswareId": "fizz-glass",
+      "iceId": "none",
+      "garnish": null,
+      "sourceIds": ["iba-ramos-fizz", "fda-egg-safety", "guelph-milk-proteins"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method is paraphrased and adds an explicit pasteurization requirement."
+    },
+    {
+      "id": "iba-mai-tai-reference",
+      "name": "Mai Tai",
+      "archetype": "tropical",
+      "components": [
+        { "ingredientId": "aged-jamaican-rum", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "amber-martinique-rum", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "IBA specifies a Martinique molasses rum." },
+        { "ingredientId": "lime-juice", "amount": { "value": 30, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "orange-liqueur", "amount": { "value": 15, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "IBA specifies orange curaçao." },
+        { "ingredientId": "orgeat-syrup", "amount": { "value": 15, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Contains tree nuts." },
+        { "ingredientId": "simple-syrup-1-1", "amount": { "value": 7.5, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null }
+      ],
+      "techniqueIds": ["shake"],
+      "methodSteps": ["Shake all liquid ingredients with ice.", "Strain into an ice-filled old-fashioned glass."],
+      "glasswareId": "old-fashioned-glass",
+      "iceId": "cubed",
+      "garnish": "Pineapple spear, mint leaves, and lime peel, following the cited reference.",
+      "sourceIds": ["iba-mai-tai"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased; garnish items are not treated as liquid formula components."
+    },
+    {
+      "id": "iba-penicillin-reference",
+      "name": "Penicillin",
+      "archetype": "sour",
+      "components": [
+        { "ingredientId": "blended-scotch", "amount": { "value": 60, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": null },
+        { "ingredientId": "lemon-juice", "amount": { "value": 22.5, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "Freshly squeezed." },
+        { "ingredientId": "honey-syrup-3-1", "amount": { "value": 22.5, "unit": "ml" }, "optional": false, "stage": "pre-chill", "note": "The seed preparation fixes a house concentration; rebalance if the cited bar uses another concentration." },
+        { "ingredientId": "islay-scotch", "amount": { "value": 7.5, "unit": "ml" }, "optional": false, "stage": "post-chill", "note": "Float over the finished drink." }
+      ],
+      "techniqueIds": ["shake"],
+      "methodSteps": ["Shake blended Scotch, lemon, and honey syrup with ice.", "Strain over fresh ice, then float the smoky Scotch on the surface."],
+      "glasswareId": "old-fashioned-glass",
+      "iceId": "large-cube",
+      "garnish": "Candied ginger.",
+      "sourceIds": ["iba-penicillin"],
+      "sourceStatus": "canonical-reference",
+      "editorialNote": "Method wording is paraphrased; honey-syrup concentration is an explicit project preparation assumption."
+    }
+  ]
+}
