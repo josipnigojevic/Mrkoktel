@@ -30,7 +30,7 @@ services:
     depends_on:
       db:
         condition: service_healthy
-    command: ["sh", "-c", "pnpm db:migrate && pnpm db:seed"]
+    command: ["sh", "-c", "pnpm db:migrate && pnpm db:seed && pnpm db:ensure-iba"]
     security_opt:
       - no-new-privileges:true
 

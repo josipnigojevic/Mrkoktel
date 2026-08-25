@@ -67,9 +67,15 @@ pnpm test:ui
 
 The stress command reports rejection reasons, archetype and ingredient coverage, pairing/base coverage, duplicate recipes and names, invariant failures, score extrema, and bucketed balance distributions. A nonzero invariant count or generation failure makes it exit unsuccessfully.
 
-## Explicit source imports
+## IBA production data
 
-Normal application requests never scrape a website or read the supplied book. Imports are deliberate operator actions.
+Normal application requests never scrape a website or read the supplied book. Production bootstrap does, however, ensure the IBA corpus exists before the app starts: `docker compose up` runs the `migrate` job, which executes `pnpm db:migrate && pnpm db:seed && pnpm db:ensure-iba`. The starter seed alone contains only 20 reviewed formulations; production should not stop there.
+
+`pnpm db:ensure-iba` checks the database first. If the expected 102 IBA cocktail records are already present, it exits without adding duplicate import runs. If they are missing, it performs the bounded, rate-limited IBA import and persists snapshots, staging records, review issues, and source-linked formulations.
+
+## Manual source imports
+
+Manual import commands are still available for inspection and refresh work.
 
 Inspect the current IBA corpus without writing to PostgreSQL:
 
@@ -80,7 +86,7 @@ pnpm import:iba -- --dry-run --cache-dir data/imports/cache
 After reviewing the summary, persist snapshots, staging records, review issues, and source-linked formulations. Records with unresolved ingredients or unsupported quantities remain explicitly marked for review rather than being presented as fully resolved:
 
 ```sh
-pnpm import:iba -- --persist --cache-dir data/imports/cache
+pnpm db:ensure-iba
 ```
 
 Extract review candidates from a locally supplied PDF without storing book prose:

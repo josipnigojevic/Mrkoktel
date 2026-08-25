@@ -23,6 +23,7 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx src/db/migrate.ts",
     "db:seed": "tsx src/db/seed.ts",
+    "db:ensure-iba": "tsx scripts/ensure-iba-import.ts",
     "import:iba": "tsx scripts/import-iba.ts",
     "import:flavor": "tsx scripts/import-flavor-pdf.ts"
   },

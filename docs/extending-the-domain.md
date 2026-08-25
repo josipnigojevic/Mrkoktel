@@ -4,7 +4,7 @@
 
 This release intentionally has three data planes rather than an implicit synchronization path:
 
-1. `data/seed` is the validated, provenance-aware starter bundle. `pnpm db:seed` writes its 47 ingredients, 20 formulations, and related reference records to PostgreSQL; DB-backed public/admin pages read these records.
+1. `data/seed` is the validated, provenance-aware starter bundle. `pnpm db:seed` writes its 47 ingredients, 20 formulations, and related reference records to PostgreSQL. Production Compose then runs `pnpm db:ensure-iba` so a fresh deployment does not stop at the starter formulation count.
 2. `src/domain/catalog/reference.ts` is the generator's compiled runtime catalog. It currently contains 29 ingredients and its own compatibility edges. Generator and stress results reflect this catalog, not every row in PostgreSQL.
 3. Explicit IBA and Flavor PDF imports write snapshots, staging records, candidates, issues, and valid normalized records to PostgreSQL. They do not change the compiled generator catalog.
 

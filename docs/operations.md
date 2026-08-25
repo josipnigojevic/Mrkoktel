@@ -22,7 +22,7 @@ curl --fail http://127.0.0.1:3000/api/health/live
 curl --fail http://127.0.0.1:3000/api/health/ready
 ```
 
-Compose starts a PostgreSQL 18 container, waits for its health check, runs the checked-in migrations and idempotent seed in a one-shot tools container, and then starts the unprivileged standalone web server. PostgreSQL 18 stores `PGDATA` under `/var/lib/postgresql/18/docker`; the named volume deliberately mounts `/var/lib/postgresql` as required by the official image.
+Compose starts a PostgreSQL 18 container, waits for its health check, runs the checked-in migrations, seeds the base vocabulary, and ensures the observed IBA cocktail corpus is persisted in a one-shot tools container before the web server starts. A fresh production deployment must not stop at the 20-row starter formulation seed: `pnpm db:ensure-iba` skips only when at least the expected 102 IBA cocktail records are already present. PostgreSQL 18 stores `PGDATA` under `/var/lib/postgresql/18/docker`; the named volume deliberately mounts `/var/lib/postgresql` as required by the official image.
 
 ### Database URL and reserved characters
 
@@ -50,10 +50,10 @@ Create SQL migration files during development with:
 pnpm db:generate
 ```
 
-Review the SQL and schema snapshot before committing. Production applies only checked-in migration history:
+Review the SQL and schema snapshot before committing. Production applies checked-in migration history and then verifies the IBA corpus:
 
 ```sh
-docker compose run --rm migrate pnpm db:migrate
+docker compose run --rm migrate sh -c "pnpm db:migrate && pnpm db:seed && pnpm db:ensure-iba"
 ```
 
 For an application upgrade:
@@ -62,7 +62,7 @@ For an application upgrade:
 2. Pull the target commit/tag.
 3. Review release notes, migration SQL, and environment changes.
 4. Build the new images.
-5. Run the migration job.
+5. Run the migration/bootstrap job.
 6. Replace the app container and confirm readiness and key workflows.
 
 Never roll application code back across an incompatible schema migration without a tested database restore/forward-fix plan.
@@ -115,7 +115,7 @@ Set `APP_ORIGIN=https://cocktails.example.com`. The application’s origin check
 
 ## Source imports in containers
 
-IBA imports need deliberate outbound network access. Mount one host cache into both one-shot containers so the content-addressed source HTML from both runs survives container exit and remains available for provenance review:
+The production bootstrap already runs `pnpm db:ensure-iba`; it performs a live IBA import only when the expected corpus is missing, and otherwise exits without adding duplicate import runs or issues. IBA imports need outbound network access from the tools container. To manually inspect or refresh the corpus, mount one host cache into both one-shot containers so the content-addressed source HTML from both runs survives container exit and remains available for provenance review:
 
 ```sh
 mkdir -p data/imports/cache/iba
@@ -124,10 +124,10 @@ docker compose run --rm \
   migrate pnpm import:iba -- --dry-run --cache-dir /imports/cache/iba
 docker compose run --rm \
   --volume "$PWD/data/imports/cache:/imports/cache" \
-  migrate pnpm import:iba -- --persist --cache-dir /imports/cache/iba
+  migrate pnpm db:ensure-iba
 ```
 
-The importer performs a fresh live crawl for each command; `--cache-dir` archives fetched bytes by content hash but is not an offline replay switch. Review the dry-run promptly and compare the retained hashes if exact source identity matters before persistence. The cache contains third-party source HTML used for provenance and review, so keep it out of public artifacts and source control unless its redistribution rights have been established.
+`pnpm import:iba -- --persist` always creates a new import run; use `pnpm db:ensure-iba` for deployment/bootstrap because it checks for the existing corpus first. The importer performs a fresh live crawl when it needs to import; `--cache-dir` archives fetched bytes by content hash but is not an offline replay switch. Review the dry-run promptly and compare the retained hashes if exact source identity matters before persistence. The cache contains third-party source HTML used for provenance and review, so keep it out of public artifacts and source control unless its redistribution rights have been established.
 
 For a local PDF, bind-mount only that file read-only and write a candidate report to a separate mounted directory. The tools image contains Poppler's `pdftotext`; the normal app container does not need or receive the book.
 
